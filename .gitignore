@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+Untitled-1
+.DS_Store
+.vscode/

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile picture">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="32" fill="#071025" />
+  <circle cx="128" cy="88" r="44" fill="url(#g)" opacity="0.95" />
+  <rect x="56" y="144" width="144" height="56" rx="12" fill="#0b1220" />
+  <rect x="64" y="152" width="128" height="40" rx="8" fill="#0f172a" opacity="0.6" />
+  <text x="128" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="64" fill="#071025" text-anchor="middle" alignment-baseline="middle" font-weight="700">D</text>
+</svg>

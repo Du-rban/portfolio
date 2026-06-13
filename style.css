@@ -60,6 +60,27 @@ button:hover {
   margin: 0 auto;
 }
 
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 1.25rem;
+}
+
+.hero-image {
+  flex: 0 0 auto;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(125, 211, 252, 0.15);
+  background: linear-gradient(135deg, rgba(125,211,252,0.06), rgba(56,189,248,0.04));
+  box-shadow: 0 6px 18px rgba(2,6,23,0.5);
+}
+
 .nav {
   display: flex;
   justify-content: space-between;
@@ -139,6 +160,80 @@ button:hover {
   color: var(--muted);
 }
 
+.contact-list {
+  list-style: none;
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--muted);
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  max-width: 640px;
+}
+
+.form-field {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.form-field label {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  border-radius: 0.85rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 0.95rem 1rem;
+  font: inherit;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 2px solid rgba(125, 211, 252, 0.45);
+  outline-offset: 2px;
+}
+
+.form-response {
+  min-height: 1.5rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.form-response.success {
+  color: #a5f3fc;
+}
+
+.form-response.error {
+  color: #fca5a5;
+}
+
+.form-response.sending {
+  color: var(--accent);
+}
+
+.contact-icon {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+}
+
 .stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
@@ -182,6 +277,11 @@ button:hover {
   border-color: rgba(125, 211, 252, 0.4);
 }
 
+.project-loading {
+  margin-top: 1rem;
+  color: var(--muted);
+}
+
 .project-card h3 {
   margin-top: 0;
 }
@@ -216,5 +316,9 @@ footer {
   .hero-actions {
     flex-direction: column;
     align-items: flex-start;
+  }
+  .hero-inner {
+    flex-direction: column-reverse;
+    gap: 1rem;
   }
 }
